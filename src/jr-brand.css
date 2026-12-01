@@ -1,0 +1,108 @@
+/* Jed Roughley brand for this fork (jedroughley.com/qr). Loaded after the app's own styles so it
+   wins without editing upstream files. The neutral palette lives in tailwind.config.js; this file
+   sets the theme variables, fonts and the wordmark. Fonts are self-hosted (SIL OFL, see
+   src/assets/jr-fonts/). */
+@import './assets/jr-fonts.css';
+
+:root {
+  --background: 280 33.3% 98.2%;
+  --foreground: 273.6 43.9% 11.2%;
+  --card: 0 0% 100%;
+  --card-foreground: 273.6 43.9% 11.2%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 273.6 43.9% 11.2%;
+  --primary: 272 100% 20.6%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 277.5 30.8% 94.9%;
+  --secondary-foreground: 273.6 43.9% 11.2%;
+  --muted: 277.5 30.8% 94.9%;
+  --muted-foreground: 272.5 13% 36.1%;
+  --accent: 271.8 43.6% 92.4%;
+  --accent-foreground: 273.6 43.9% 11.2%;
+  --border: 273.8 22.2% 85.9%;
+  --input: 272.1 12.4% 55.7%;
+  --ring: 272 100% 20.6%;
+  --radius: 0.25rem;
+  font-family: 'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+}
+
+:root[class~='dark'],
+.dark {
+  --background: 272.7 25.6% 8.4%;
+  --foreground: 276 35.7% 94.5%;
+  --card: 272 24.6% 12%;
+  --card-foreground: 276 35.7% 94.5%;
+  --popover: 272 24.6% 12%;
+  --popover-foreground: 276 35.7% 94.5%;
+  --primary: 265.7 64.8% 78.8%;
+  --primary-foreground: 273.6 43.9% 11.2%;
+  --secondary: 268.8 28.7% 17.1%;
+  --secondary-foreground: 276 35.7% 94.5%;
+  --muted: 268.8 28.7% 17.1%;
+  --muted-foreground: 272.5 16% 70.6%;
+  --accent: 268.8 28.7% 17.1%;
+  --accent-foreground: 276 35.7% 94.5%;
+  --border: 270 21.4% 22%;
+  --input: 272.3 10.7% 47.5%;
+  --ring: 264.5 68.7% 81.2%;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+}
+h1,
+h2,
+h3,
+summary {
+  font-family: 'Alegreya', Georgia, serif;
+}
+code,
+kbd,
+pre {
+  font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+}
+
+/* "Jed Roughley | QR generator": the name goes to the hub, as in every app on jedroughley.com. */
+.jr-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font: 700 22px/28px 'Alegreya', Georgia, serif;
+  letter-spacing: -0.01em;
+  color: #380069;
+}
+.jr-wordmark a {
+  color: inherit;
+  text-decoration: none;
+}
+.jr-wordmark a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.jr-wordmark__project {
+  padding-left: 0.75rem;
+  border-left: 1px solid #8f809c;
+  font: 500 17px/22px 'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+  color: #380069;
+}
+.dark .jr-wordmark,
+.dark .jr-wordmark__project {
+  color: #c9aef0;
+}
+.dark .jr-wordmark__project {
+  border-left-color: #7a6c86;
+}
+
+/* The fork's own credit line ("Based on Mini QR by Estee Tey…"). */
+.jr-credit a {
+  color: #380069;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.dark .jr-credit a {
+  color: #c9aef0;
+}

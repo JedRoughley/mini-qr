@@ -1,6 +1,11 @@
 import animate from 'tailwindcss-animate'
 import typography from '@tailwindcss/typography'
 
+const JR_NEUTRAL = {
+    50: '#fbf9fc', 100: '#f3eef6', 200: '#ece3f4', 300: '#dcd3e3', 400: '#9a8ca6',
+    500: '#6f6080', 600: '#5d5068', 700: '#3d2f4a', 800: '#1f1726', 900: '#16101b', 950: '#0f0a13'
+  }
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -20,6 +25,12 @@ export default {
     },
     extend: {
       colors: {
+        // Jed Roughley brand neutrals (violet-leaning) in place of Tailwind's greys, so every
+        // hard-coded zinc/gray/slate/neutral class in the app takes the brand look.
+        zinc: JR_NEUTRAL,
+        gray: JR_NEUTRAL,
+        slate: JR_NEUTRAL,
+        neutral: JR_NEUTRAL,
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',

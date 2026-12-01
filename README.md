@@ -1,5 +1,23 @@
 # Mini QR
 
+> **This is a modified fork, styled for [jedroughley.com/qr](https://jedroughley.com/qr/).**
+> The original is [**Mini QR** by Estee Tey (lyqht)](https://github.com/lyqht/mini-qr) and its
+> contributors. All credit for the app goes to them. If it's useful to you, consider
+> [sponsoring the original](https://github.com/sponsors/lyqht).
+>
+> Branch `jedroughley` is based on upstream commit `fe46504` (August 2026). Changes made by Jed Roughley
+> from 1 December 2026 onwards:
+> - Jed Roughley brand: violet-leaning neutrals in place of Tailwind's greys (`tailwind.config.js`),
+>   brand theme variables, Alegreya fonts, self-hosted with their SIL OFL licences, and the
+>   "Jed Roughley | QR generator" title (`src/jr-brand.css`, `src/assets/jr-fonts/`).
+> - Only two built-in presets, Valley and Jed Roughley (`src/assets/presets/`).
+> - Credits always shown: "Based on Mini QR by Estee Tey", with links to the original, the licence
+>   and this source.
+> - Build settings in `.env.production`: no browser storage, and a default link.
+> - `deploy-jedroughley.sh` builds the app and publishes it to the site.
+>
+> Like the original, this fork is licensed under the **GNU GPL v3.0** (see [LICENSE](LICENSE)).
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 An app to create beautiful QR codes and scan various QR code types.

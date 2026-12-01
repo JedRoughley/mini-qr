@@ -168,7 +168,7 @@ onUnmounted(() => {
       <div class="flex flex-col gap-4">
         <!-- App title -->
         <div class="flex items-center">
-          <h1 class="text-xl text-gray-700 dark:text-gray-100">MiniQR</h1>
+          <h1 class="jr-wordmark"><a href="/" title="All apps at jedroughley.com">Jed Roughley</a> <span class="jr-wordmark__project">QR generator</span></h1>
         </div>
 
         <!-- Dark mode toggle -->
@@ -307,15 +307,13 @@ onUnmounted(() => {
           class="relative flex flex-col gap-2 text-sm text-zinc-600 dark:text-zinc-400 md:hidden"
         >
           <div class="flex items-center justify-between gap-1">
-            <span class="text-start">
-              {{ t('Created by') }}
-              <br />
-              <a
-                href="https://github.com/lyqht"
-                target="_blank"
-                class="text-zinc-900 hover:text-zinc-700 dark:text-zinc-100 dark:hover:text-zinc-300"
-                >Estee Tey 🐧🌻</a
-              >
+            <span class="jr-credit">
+              Based on
+              <a href="https://github.com/lyqht/mini-qr" target="_blank" rel="noreferrer">Mini QR</a>
+              by
+              <a href="https://github.com/lyqht" target="_blank" rel="noreferrer">Estee Tey</a>
+              (<a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noreferrer">GPL-3.0</a>) ·
+              <a href="https://github.com/JedRoughley/mini-qr/tree/jedroughley" target="_blank" rel="noreferrer">source for this version</a>
             </span>
             <a
               href="https://github.com/sponsors/lyqht?frequency=one-time&sponsor=lyqht"
