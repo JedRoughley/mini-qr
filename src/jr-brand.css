@@ -106,3 +106,26 @@ pre {
 .dark .jr-credit a {
   color: #c9aef0;
 }
+
+/* Phones: the "JR" button back to jedroughley.com, clear of the Create/Scan tab bar. */
+.jr-hub {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  background: #fff;
+  color: #380069;
+  font: 700 15px/1 'Alegreya', Georgia, serif;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(30, 16, 41, 0.14), 0 4px 14px rgba(30, 16, 41, 0.12);
+}
+.dark .jr-hub {
+  background: #1f1726;
+  color: #c9aef0;
+}

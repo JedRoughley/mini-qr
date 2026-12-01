@@ -77,6 +77,14 @@ const isModeToggleDisabled = computed(() => {
 
 <template>
   <main>
+    <!-- Phones: the header is just the Create/Scan tabs, so a small JR button links to the hub. -->
+    <a
+      class="jr-hub md:hidden"
+      href="/"
+      title="All apps at jedroughley.com"
+      aria-label="All apps at jedroughley.com"
+      >JR</a
+    >
     <!-- Desktop header - only visible on desktop -->
     <div class="hidden md:mx-auto md:my-4 md:flex md:w-5/6 md:flex-row md:justify-between md:ps-4">
       <div class="flex items-center">
