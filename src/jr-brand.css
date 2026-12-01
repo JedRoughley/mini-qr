@@ -113,7 +113,7 @@ pre {
   top: 12px;
   left: 12px;
   z-index: 60;
-  display: inline-flex;
+  display: none; /* phones only: shown in the media query below */
   align-items: center;
   justify-content: center;
   width: 38px;
@@ -125,7 +125,37 @@ pre {
   text-decoration: none;
   box-shadow: 0 1px 2px rgba(30, 16, 41, 0.14), 0 4px 14px rgba(30, 16, 41, 0.12);
 }
+@media (max-width: 767px) {
+  .jr-hub {
+    display: inline-flex;
+  }
+}
 .dark .jr-hub {
   background: #1f1726;
+  color: #c9aef0;
+}
+
+/* "This is a reskin of Mini QR by Estee Tey…" at the top of the page, on every screen size. */
+.jr-reskin-note {
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #dcd3e3;
+  border-radius: 0.25rem;
+  background: #fbf9fc;
+  color: #5d5068;
+  font-size: 14px;
+  line-height: 20px;
+}
+.jr-reskin-note a {
+  color: #380069;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.dark .jr-reskin-note {
+  border-color: #382c44;
+  background: #1f1726;
+  color: #b5a8c0;
+}
+.dark .jr-reskin-note a {
   color: #c9aef0;
 }

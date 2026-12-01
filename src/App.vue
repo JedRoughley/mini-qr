@@ -272,6 +272,19 @@ const isModeToggleDisabled = computed(() => {
     >
       <!-- Main content area with conditional rendering based on app mode -->
       <div class="w-full lg:w-5/6">
+        <!-- This is someone else's app, restyled: say so on every screen size. -->
+        <p class="jr-reskin-note">
+          This is a reskin of
+          <a href="https://github.com/lyqht/mini-qr" target="_blank" rel="noreferrer">Mini QR</a>
+          by <a href="https://github.com/lyqht" target="_blank" rel="noreferrer">Estee Tey</a>. The
+          app and all its features are her work; only the look has been changed for jedroughley.com.
+          <a
+            href="https://github.com/JedRoughley/mini-qr/tree/jedroughley"
+            target="_blank"
+            rel="noreferrer"
+            >See the changes</a
+          >.
+        </p>
         <div v-if="appMode === AppMode.Create">
           <QRCodeCreate :initial-data="capturedData" />
         </div>
