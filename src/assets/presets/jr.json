@@ -1,0 +1,33 @@
+{
+  "props": {
+    "data": "https://jedroughley.com/",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iIzM4MDA2OSIvPjx0ZXh0IHg9IjE2IiB5PSIyMy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQWxlZ3JleWEsIEdlb3JnaWEsIHNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIwIiBmaWxsPSIjZmZmZmZmIj5KUjwvdGV4dD48L3N2Zz4K",
+    "width": 500,
+    "height": 500,
+    "margin": 4,
+    "dotsOptions": {
+      "color": "#380069",
+      "type": "rounded"
+    },
+    "cornersSquareOptions": {
+      "color": "#380069",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#9a5622",
+      "type": "square"
+    },
+    "imageOptions": {
+      "margin": 2,
+      "imageSize": 0.35
+    },
+    "qrOptions": {
+      "errorCorrectionLevel": "H"
+    }
+  },
+  "style": {
+    "borderRadius": "4px",
+    "background": "#ffffff"
+  },
+  "frame": null
+}
