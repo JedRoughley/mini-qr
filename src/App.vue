@@ -80,7 +80,10 @@ const isModeToggleDisabled = computed(() => {
     <!-- Desktop header - only visible on desktop -->
     <div class="hidden md:mx-auto md:my-4 md:flex md:w-5/6 md:flex-row md:justify-between md:ps-4">
       <div class="flex items-center">
-        <h1 class="jr-wordmark"><a href="/" title="All apps at jedroughley.com">Jed Roughley</a> <span class="jr-wordmark__project">QR generator</span></h1>
+        <h1 class="jr-wordmark">
+          <a href="/" title="All apps at jedroughley.com">Jed Roughley</a>
+          <span class="jr-wordmark__project">QR generator</span>
+        </h1>
 
         <!-- Mode toggle button - only visible on desktop -->
         <div

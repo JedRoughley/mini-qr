@@ -62,8 +62,15 @@ onMounted(() => {
         <a href="https://github.com/lyqht/mini-qr" target="_blank" rel="noreferrer">Mini QR</a>
         by
         <a href="https://github.com/lyqht" target="_blank" rel="noreferrer">Estee Tey</a>
-        (<a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noreferrer">GPL-3.0</a>) ·
-        <a href="https://github.com/JedRoughley/mini-qr/tree/jedroughley" target="_blank" rel="noreferrer">source for this version</a>
+        (<a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noreferrer"
+          >GPL-3.0</a
+        >) ·
+        <a
+          href="https://github.com/JedRoughley/mini-qr/tree/jedroughley"
+          target="_blank"
+          rel="noreferrer"
+          >source for this version</a
+        >
       </span>
       <span>|</span>
       <Dialog>
